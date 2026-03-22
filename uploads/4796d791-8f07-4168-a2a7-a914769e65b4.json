@@ -1,0 +1,72 @@
+[
+  {
+    "titulo": "Don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "precio": 19.99,
+    "fechaPublicacion": "1605-01-16",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "La Celestina",
+    "autor": "Fernando de Rojas",
+    "precio": 14.50,
+    "fechaPublicacion": "1499-01-01",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "precio": 22.30,
+    "fechaPublicacion": "1967-05-30",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "El amor en los tiempos del cólera",
+    "autor": "Gabriel García Márquez",
+    "precio": 18.75,
+    "fechaPublicacion": "1985-09-05",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "La sombra del viento",
+    "autor": "Carlos Ruiz Zafón",
+    "precio": 17.99,
+    "fechaPublicacion": "2001-04-17",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "El código Da Vinci",
+    "autor": "Dan Brown",
+    "precio": 16.40,
+    "fechaPublicacion": "2003-03-18",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "1984",
+    "autor": "George Orwell",
+    "precio": 13.25,
+    "fechaPublicacion": "1949-06-08",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "Rebelión en la granja",
+    "autor": "George Orwell",
+    "precio": 11.90,
+    "fechaPublicacion": "1945-08-17",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "El principito",
+    "autor": "Antoine de Saint-Exupéry",
+    "precio": 12.50,
+    "fechaPublicacion": "1943-04-06",
+    "rutaPortada": null
+  },
+  {
+    "titulo": "Los juegos del hambre",
+    "autor": "Suzanne Collins",
+    "precio": 15.80,
+    "fechaPublicacion": "2008-09-14",
+    "rutaPortada": null
+  }
+]
